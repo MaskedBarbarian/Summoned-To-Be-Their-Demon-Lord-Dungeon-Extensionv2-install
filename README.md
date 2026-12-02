@@ -1,5 +1,7 @@
 # Summoned-To-Be-Their-Demon-Lord-Dungeon-Extensionv2-install
 
+<img width="1670" height="941" alt="ChatGPT Image Dec 1, 2026, 05_07_35 AM" src="https://github.com/user-attachments/assets/4968d697-8c97-4a5c-a8b0-e359241ef6ac" />
+
 INSTALLATION INSTRUCTIONS:
 
 STEP 1:
