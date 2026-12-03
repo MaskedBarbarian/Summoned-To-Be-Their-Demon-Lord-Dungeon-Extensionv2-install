@@ -22,4 +22,4 @@ Left click on that icon then click on 'select adventure' and click 'Import adven
 If you see something like this in the output that means its working<img width="1916" height="901" alt="Screenshot 2026-12-02 142401" src="https://github.com/user-attachments/assets/75328d54-6d62-4977-bbef-d4dbb667b15f" />
 
 
-Step 4 (Optional but recommended). If you're using Visual novel mode go to settings and make sure 'Track Speakers' is off because it tends to cause more issues than it solves.<img width="1919" height="919" alt="Screenshot 2026-12-02 at 14-27-23 AI Dungeon" src="https://github.com/user-attachments/assets/6dfa3667-20d3-4c9c-90c5-61aaeb859db4" />
+Step 4 (Optional but recommended): If you're using Visual novel mode go to settings and make sure 'Track Speakers' is off because it tends to cause more issues than it solves.<img width="1919" height="919" alt="Screenshot 2026-12-02 at 14-27-23 AI Dungeon" src="https://github.com/user-attachments/assets/6dfa3667-20d3-4c9c-90c5-61aaeb859db4" />
