@@ -12,7 +12,7 @@ Install Dungeon Extension v2 Resurrected using one of these.
 [[Firefox](https://addons.mozilla.org/en-US/firefox/addon/dungeonextensionv2resurrect/)] [[Chrome](https://chromewebstore.google.com/detail/dungeon-extension-v2-resu/keegfhpckdjecndjlgmjnjlfhlnepiga?pli=1)] [[Github](https://github.com/Oratorian/ai-dungeon-browser-extension-v2)]
 
 
-STEP 2: Install the .json [here]([url](https://github.com/MaskedBarbarian/Summoned-To-Be-Their-Demon-Lord-Dungeon-Extensionv2-install/releases/tag/Portraits))
+STEP 2: Install the .json [here]([(https://github.com/MaskedBarbarian/Summoned-To-Be-Their-Demon-Lord-Dungeon-Extensionv2-install/releases/tag/Portraits)])
 STEP 3: after installing the extension start an adventure of Summoned To Be Their Demon Lord and you should see an icon in the bottom right pictured here<img width="1898" height="815" alt="Screenshot 2026-12-02 at 14-18-37 AI Dungeon" src="https://github.com/user-attachments/assets/b3027f96-80ff-4d83-b94f-c424908de170" />
 
 Left click on that icon then click on 'select adventure' and click 'Import adventure' pictured here and import the downloaded .json <img width="1919" height="919" alt="Screenshot 2026-12-02 at 14-20-53 AI Dungeon" src="https://github.com/user-attachments/assets/d2463dc7-d10a-4d43-8445-3e9ce2da5b67" />
