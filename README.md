@@ -24,3 +24,8 @@ If you see something like this in the output that means its working<img width="1
 
 
 Hover your mouse over a character's highlighted name to see their portrait<img width="1911" height="892" alt="Screenshot 2026-12-21 201134" src="https://github.com/user-attachments/assets/b1be432e-d922-426f-8599-4eb294d14dd5" />
+
+
+Or use the optional visual novel mode<img width="1916" height="876" alt="Screenshot 2026-12-21 201224" src="https://github.com/user-attachments/assets/ca52d34a-b98a-4f38-b06c-180a96364557" />
+
+
