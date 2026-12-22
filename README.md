@@ -27,7 +27,3 @@ Hover your mouse over a character's highlighted name to see their portrait<img w
 
 
 Or use the optional visual novel mode<img width="1916" height="876" alt="Screenshot 2026-12-21 201224" src="https://github.com/user-attachments/assets/ca52d34a-b98a-4f38-b06c-180a96364557" />
-
-
-Enjoy!
-
