@@ -21,3 +21,6 @@ Left click on that icon then click on 'select adventure' and click 'Import adven
 
 
 If you see something like this in the output that means its working<img width="1916" height="901" alt="Screenshot 2026-12-02 142401" src="https://github.com/user-attachments/assets/75328d54-6d62-4977-bbef-d4dbb667b15f" />
+
+
+Hover your mouse over a character's highlighted name to see their portrait<img width="1911" height="892" alt="Screenshot 2026-12-21 201134" src="https://github.com/user-attachments/assets/b1be432e-d922-426f-8599-4eb294d14dd5" />
